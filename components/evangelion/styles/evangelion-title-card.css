@@ -1,0 +1,65 @@
+/* EvaTitleCard: the episode title card. */
+.eu-tc {
+  --eu-tc-ink: #f3f0e9;
+  --eu-tc-line: clamp(52px, min(16.6vw, 22svh), 184px);
+  color: var(--eu-tc-ink);
+  min-width: 0;
+}
+.eu-tc[data-size="lg"] { --eu-tc-line: clamp(64px, min(20.5vw, 21svh), 236px); }
+
+.eu-tc-h {
+  display: inline-flex;
+  flex-direction: column;
+  margin: 0;
+  font-family: var(--eva-mincho), serif;
+  font-weight: 800;
+  font-size: var(--eu-tc-line);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  transform: scaleX(0.86);
+  transform-origin: left top;
+  text-shadow: 0 0 1.5px rgba(255, 255, 255, 0.55), 0 0 0.22em rgba(255, 255, 255, 0.16);
+  white-space: nowrap;
+}
+
+.eu-tc-ep {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 0.08em;
+  line-height: 1;
+}
+.eu-tc-kicker {
+  font-size: 0.17em;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.08em;
+}
+.eu-tc-num { font-size: 0.4em; letter-spacing: -0.02em; }
+
+.eu-tc-line { display: block; }
+
+.eu-tc-last { display: flex; align-items: flex-end; gap: 0.12em; }
+
+.eu-tc-en {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0.1em;
+  font-size: 0.205em;
+  line-height: 1.12;
+  letter-spacing: -0.012em;
+}
+
+@keyframes eu-tc-cut {
+  0% { opacity: 0; }
+  5% { opacity: 1; filter: brightness(2.2) blur(1.5px); }
+  9% { opacity: 0.12; }
+  15% { opacity: 1; filter: brightness(1.5); }
+  21% { opacity: 0.55; }
+  30%, 100% { opacity: 1; filter: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .eu-tc:not([data-on]) .eu-tc-h { opacity: 0; }
+  .eu-tc[data-on] .eu-tc-h { animation: eu-tc-cut 1.1s steps(1, end) both; }
+}

@@ -1,0 +1,20 @@
+/* EvaHarmonics */
+.eu-harm { border: 1.5px solid var(--eu-accent); background: #060405; min-width: 0; }
+.eu-harm-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--eu-border-soft);
+}
+.eu-harm-title { font: 700 clamp(16px, 1.8vw, 21px)/1 var(--eva-telop), sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--eu-accent); }
+.eu-harm-title i { font: 800 0.95em/1 var(--eva-mincho), serif; font-style: normal; margin-left: 0.5em; }
+.eu-harm-status { font: 400 15px/1 var(--eva-mono), monospace; letter-spacing: 0.06em; color: var(--eu-accent); }
+.eu-harm canvas { display: block; width: 100%; height: clamp(260px, 30vw, 420px); }
+.eu-harm-legend { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 12px 18px; border-top: 1px solid var(--eu-border-soft); font-size: 15px; color: var(--eu-muted); }
+.eu-harm-legend span { display: inline-flex; align-items: center; gap: 10px; }
+.eu-harm-legend span::before { content: ""; width: 22px; height: 3px; background: currentColor; }
+.eu-harm-legend [data-k="a"]::before { background: rgba(248, 96, 36, 0.92); }
+.eu-harm-legend [data-k="b"]::before { background: rgba(72, 124, 255, 0.9); }
+.eu-harm-legend [data-k="ring"]::before { width: 10px; height: 16px; background: none; border: 1.5px solid rgba(216, 78, 180, 0.9); border-radius: 50%; }

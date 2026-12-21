@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "next-dev", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3000 },
+    { "name": "static-out", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "3090", "--directory", "out"], "port": 3090 }
+  ]
+}

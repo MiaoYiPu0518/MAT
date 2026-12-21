@@ -1,0 +1,24 @@
+/* EvaScope */
+.eu-scope { border: 1.5px solid var(--eu-accent); background: #030202; min-width: 0; }
+.eu-scope-head, .eu-scope-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  font: 700 13px/1 var(--eva-telop), sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--eu-muted);
+}
+.eu-scope-head { border-bottom: 1px solid var(--eu-border-soft); }
+.eu-scope-foot { border-top: 1px solid var(--eu-border-soft); }
+.eu-scope-title { color: var(--eu-accent); font-size: clamp(16px, 1.8vw, 21px); letter-spacing: 0.06em; }
+.eu-scope-title i { font: 800 0.95em/1 var(--eva-mincho), serif; font-style: normal; margin-left: 0.5em; }
+.eu-scope-count { color: var(--eu-alert); font-family: var(--eva-mono), monospace; letter-spacing: 0.06em; }
+.eu-scope svg { display: block; width: 100%; height: clamp(180px, 24vw, 300px); }
+.eu-scope-grid { stroke: rgba(94, 227, 155, 0.12); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.eu-scope-thr { stroke: var(--eu-alert); stroke-width: 1.5; stroke-dasharray: 8 6; vector-effect: non-scaling-stroke; }
+.eu-scope-trace { fill: none; stroke: var(--eu-mint); stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linejoin: bevel; }
+.eu-shell[data-halation="on"] .eu-scope-trace { filter: drop-shadow(0 0 4px rgba(94, 227, 155, 0.6)); }
+.eu-scope-peak path { stroke: var(--eu-alert); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.eu-scope-peak rect { fill: none; stroke: var(--eu-alert); stroke-width: 2; vector-effect: non-scaling-stroke; }

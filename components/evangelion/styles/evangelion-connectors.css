@@ -1,0 +1,42 @@
+/* EvaConnectors */
+.eu-conn { border: 1.5px solid var(--eu-accent); background: #050304; min-width: 0; }
+.eu-conn-head, .eu-conn-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--eu-border-soft);
+}
+.eu-conn-foot { border-bottom: 0; border-top: 1px solid var(--eu-border-soft); font-size: 15px; line-height: 1.7; color: var(--eu-muted); }
+.eu-conn-title { font: 700 clamp(16px, 1.8vw, 21px)/1 var(--eva-telop), sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--eu-accent); }
+.eu-conn-title i { font: 800 0.95em/1 var(--eva-mincho), serif; font-style: normal; margin-left: 0.5em; }
+.eu-conn-count { font: 400 15px/1 var(--eva-mono), monospace; color: var(--eu-mint); letter-spacing: 0.06em; }
+.eu-conn-count b { font-weight: 400; color: var(--eu-alert); }
+.eu-conn-scroll { overflow-x: auto; scrollbar-color: var(--eu-accent) #1a0d06; }
+.eu-conn svg { display: block; width: 100%; min-width: 860px; height: auto; }
+
+.eu-conn-col { font: 800 19px/1 var(--eva-mincho), serif; fill: var(--eu-ink); }
+.eu-conn-colcode { font: 700 13px/1 var(--eva-telop), sans-serif; letter-spacing: 0.14em; fill: var(--eu-accent); }
+.eu-conn-bus { stroke: var(--eu-accent); stroke-width: 2; }
+.eu-conn-bus[data-hot] { stroke: var(--eu-alert); stroke-width: 5; }
+.eu-conn-tick { stroke: var(--eu-accent); stroke-width: 1.2; opacity: 0.7; }
+.eu-conn-code { font: 700 12px/1 var(--eva-telop), sans-serif; letter-spacing: 0.06em; fill: var(--eu-accent); }
+.eu-conn-num { font: 700 22px/1 var(--eva-telop), sans-serif; fill: var(--eu-accent); }
+
+.eu-conn-face { fill: #1b0f0b; stroke: rgba(240, 135, 36, 0.35); stroke-width: 1; }
+.eu-conn-side { fill: #0d0705; }
+.eu-conn-tab { fill: #5a3412; }
+.eu-conn-slab[data-state="ok"] .eu-conn-face { fill: var(--eu-mint); stroke: none; }
+.eu-conn-slab[data-state="ok"] .eu-conn-side { fill: #1d6a43; }
+.eu-conn-slab[data-state="ok"] .eu-conn-tab { fill: #f0a23e; }
+.eu-conn-slab[data-state="fail"] .eu-conn-face { fill: #c81a14; stroke: none; }
+.eu-conn-slab[data-state="fail"] .eu-conn-side { fill: #5c0905; }
+.eu-conn-slab[data-state="fail"] .eu-conn-tab { fill: #f0a23e; }
+.eu-conn-slab[data-state="fail"] :is(.eu-conn-num, .eu-conn-code) { fill: var(--eu-alert); }
+
+.eu-conn-border rect { fill: #b3150f; stroke: #ff5a3a; stroke-width: 1.5; }
+.eu-conn-border text { font: 700 15px/1 var(--eva-telop), sans-serif; letter-spacing: 0.12em; fill: #ffb08a; }
+
+.eu-shell[data-halation="on"] .eu-conn-slab[data-state="ok"] .eu-conn-face { filter: drop-shadow(0 0 3px rgba(94, 227, 155, 0.45)); }
+.eu-shell[data-halation="on"] .eu-conn-slab[data-state="fail"] .eu-conn-face { filter: drop-shadow(0 0 4px rgba(227, 28, 24, 0.6)); }
